@@ -170,6 +170,7 @@ export default function AssignTask() {
     { value: "fortnightly", label: "Fortnightly" },
     { value: "monthly", label: "Monthly" },
     { value: "quarterly", label: "Quarterly" },
+    { value: "half-yearly", label: "Half Yearly" },
     { value: "yearly", label: "Yearly" },
     { value: "end-of-1st-week", label: "End of 1st Week" },
     { value: "end-of-2nd-week", label: "End of 2nd Week" },
@@ -558,6 +559,20 @@ export default function AssignTask() {
             const nextIndex4 = findClosestWorkingDayIndex(futureDatesList, targetDateStr4);
             if (nextIndex4 !== -1 && nextIndex4 > currentIndex) {
               currentIndex = nextIndex4;
+            } else {
+              currentIndex = futureDatesList.length;
+            }
+            break;
+          }
+          case "half-yearly": {
+            const [taskDayH, taskMonthH, taskYearH] = taskDateStr.split('/').map(Number);
+            const currentDateH = new Date(taskYearH, taskMonthH - 1, taskDayH);
+            const targetDateH = addMonths(currentDateH, 6);
+            const targetDateStrH = formatDateToDDMMYYYY(targetDateH);
+
+            const nextIndexH = findClosestWorkingDayIndex(futureDatesList, targetDateStrH);
+            if (nextIndexH !== -1 && nextIndexH > currentIndex) {
+              currentIndex = nextIndexH;
             } else {
               currentIndex = futureDatesList.length;
             }

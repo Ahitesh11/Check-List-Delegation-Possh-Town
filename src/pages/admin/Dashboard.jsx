@@ -715,6 +715,8 @@ export default function AdminDashboard() {
         return "bg-orange-100 text-orange-700 hover:bg-orange-200"
       case "quarterly":
         return "bg-amber-100 text-amber-700 hover:bg-amber-200"
+      case "half-yearly":
+        return "bg-cyan-100 text-cyan-700 hover:bg-cyan-200"
       case "yearly":
         return "bg-emerald-100 text-emerald-700 hover:bg-emerald-200"
       default:

@@ -6,6 +6,7 @@ const FREQ_LABELS = {
   weekly: "📅 Weekly",
   monthly: "🗓️ Monthly",
   quarterly: "📊 Quarterly",
+  "half-yearly": "🗂️ Half Yearly",
   yearly: "🎯 Yearly",
   "end-of-week": "🏁 End of Week",
 };

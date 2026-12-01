@@ -224,6 +224,7 @@ const CheckListMaster = () => {
       case "fortnightly": return "bg-teal-100 text-teal-700"
       case "monthly": return "bg-orange-100 text-orange-700"
       case "quarterly": return "bg-amber-100 text-amber-700"
+      case "half-yearly": return "bg-cyan-100 text-cyan-700"
       case "yearly": return "bg-emerald-100 text-emerald-700"
       default: return "bg-slate-100 text-slate-700"
     }
